@@ -35,6 +35,7 @@ At the AiRA Lab, we believe that great research begins with respect and collabor
 
 {% capture master_content %}
 {% include portrait.html lookup="nguyen-nhu-thinh" style="grid" %}
+{% include portrait.html lookup="nguyen-tat-thang" style="grid" %}
 {% endcapture %}
 
 {% include grid.html content=master_content style="team" %}
