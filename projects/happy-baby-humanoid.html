@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en" data-dark="false">
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <!--
+  put your analytics (e.g. Google Analytics) tracking code here
+-->
+
+  <!--
+  put your search engine verification (e.g. Google Search Console) tag here
+-->
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Happy Baby - Humanoid | AiRA-HUST</title>
+
+<link rel="icon" href="/AiRA/images/icon.png">
+
+<meta name="title" content="Happy Baby - Humanoid">
+<meta name="description" content="An engaging 1-3 sentence description of your lab.">
+
+<meta property="og:title" content="Happy Baby - Humanoid">
+<meta property="og:site_title" content="AiRA-HUST">
+<meta property="og:description" content="An engaging 1-3 sentence description of your lab.">
+<meta property="og:url" content="https://aira-hust.github.io/AiRA">
+<meta property="og:image" content="">
+<meta property="og:locale" content="en_US">
+
+<meta property="twitter:title" content="Happy Baby - Humanoid">
+<meta property="twitter:description" content="An engaging 1-3 sentence description of your lab.">
+<meta property="twitter:url" content="https://aira-hust.github.io/AiRA">
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:image" content="">
+
+
+  <meta property="og:type" content="website">
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "WebSite",
+    
+    "name": "Happy Baby - Humanoid",
+    "description": "An engaging 1-3 sentence description of your lab.",
+    "headline": "Happy Baby - Humanoid",
+    "publisher": {
+      "@type": "Organization",
+      "logo": { "@type": "ImageObject", "url": "/AiRA/images/icon.png" }
+    },
+    "url": "https://aira-hust.github.io/AiRA"
+  }
+</script>
+
+<link rel="alternate" type="application/rss+xml" href="https://aira-hust.github.io/AiRA/feed.xml">
+
+  <!-- Google Fonts -->
+<!-- automatically get url from fonts used in theme file -->
+
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+
+<!-- Font Awesome icons (load asynchronously due to size) -->
+
+<link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet" media="none" onload="this.removeAttribute('media'); this.onload = null;">
+<noscript>
+  <link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet">
+</noscript>
+
+  <!-- third party styles -->
+<!-- https://stylishthemes.github.io/Syntax-Themes/pygments/ -->
+<link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet">
+
+<!-- include all sass in styles folder -->
+
+
+  
+    <link href="/AiRA/_styles/-theme.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/alert.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/all.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/anchor.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/background.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/body.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/bold.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/button.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/card.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/checkbox.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/citation.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/code.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/cols.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/dark-toggle.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/details.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/feature.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/figure.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/float.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/font.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/footer.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/form.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/grid.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/header.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/heading.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/highlight.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/icon.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/image.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/link.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/list.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/main.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/paragraph.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/portrait.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/post-excerpt.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/post-info.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/post-nav.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/quote.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/rule.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/search-box.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/search-info.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/section.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/table.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/tags.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/textbox.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/tooltip.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/util.css" rel="stylesheet">
+  
+
+  
+    <link href="/AiRA/_styles/video.css" rel="stylesheet">
+  
+
+
+<!-- include all css in styles folder -->
+
+
+
+  <!-- third party scripts -->
+<script src="https://unpkg.com/@popperjs/core@2" defer></script>
+<script src="https://unpkg.com/tippy.js@6" defer></script>
+<script src="https://unpkg.com/mark.js@8" defer></script>
+
+<!-- include all js in scripts folder -->
+
+
+  <script src="/AiRA/_scripts/anchors.js"></script>
+
+  <script src="/AiRA/_scripts/dark-mode.js"></script>
+
+  <script src="/AiRA/_scripts/fetch-tags.js"></script>
+
+  <script src="/AiRA/_scripts/search.js"></script>
+
+  <script src="/AiRA/_scripts/site-search.js"></script>
+
+  <script src="/AiRA/_scripts/table-wrap.js"></script>
+
+  <script src="/AiRA/_scripts/tooltip.js"></script>
+
+
+</head>
+
+  <body>
+    
+
+
+
+
+
+
+
+<header class="background" style="--image: url('/AiRA/images/background.jpg')" data-dark="true">
+  <a href="/AiRA/" class="home">
+    
+      <span class="logo">
+        
+          <img src="/AiRA/images/icon.png" alt="logo">
+        
+      </span>
+    
+    
+      <span class="title-text" data-tooltip="Home">
+        
+          <span class="title">AiRA-HUST</span>
+        
+        
+      </span>
+    
+  </a>
+
+  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+
+  <nav>
+    
+    
+      
+        <a href="/AiRA/research/" data-tooltip="Published works">
+          Research
+        </a>
+      
+    
+      
+        <a href="/AiRA/projects/" data-tooltip="Software, datasets, and more">
+          Projects
+        </a>
+      
+    
+      
+        <a href="/AiRA/team/" data-tooltip="About our team">
+          Team
+        </a>
+      
+    
+      
+        <a href="/AiRA/news/" data-tooltip="Latest updates and announcements">
+          News
+        </a>
+      
+    
+      
+        <a href="/AiRA/contact/" data-tooltip="Email, address, and location">
+          Contact
+        </a>
+      
+    
+      
+        <a href="/AiRA/opportunities/" data-tooltip="Join our research team">
+          Opportunities
+        </a>
+      
+    
+  </nav>
+</header>
+
+    <main>
+      <!--
+  modify main content of page:
+  - add section breaks
+  - attach section properties
+  - filter out blank sections
+-->
+
+
+
+
+
+
+  
+  
+  
+
+  <section class="background" data-size="page">
+    <div class="float" data-flip>
+  
+<div class="project-image">
+  <img src="/AiRA/images/HappyBaby.jpg" alt="Happy Baby - Humanoid" style="width: 100%; max-width: 400px; border-radius: 8px;">
+</div>
+
+<div class="project-info">
+  
+  
+  
+    <div class="project-tags" style="margin-top: 10px;">
+      
+        <span class="tag" style="background: #e1f5fe; color: #01579b; padding: 2px 8px; border-radius: 12px; font-size: 0.8em; margin: 2px;">
+          humanoid
+        </span>
+      
+        <span class="tag" style="background: #e1f5fe; color: #01579b; padding: 2px 8px; border-radius: 12px; font-size: 0.8em; margin: 2px;">
+          vla
+        </span>
+      
+        <span class="tag" style="background: #e1f5fe; color: #01579b; padding: 2px 8px; border-radius: 12px; font-size: 0.8em; margin: 2px;">
+          whole-body control
+        </span>
+      
+        <span class="tag" style="background: #e1f5fe; color: #01579b; padding: 2px 8px; border-radius: 12px; font-size: 0.8em; margin: 2px;">
+          human-robot interaction
+        </span>
+      
+        <span class="tag" style="background: #e1f5fe; color: #01579b; padding: 2px 8px; border-radius: 12px; font-size: 0.8em; margin: 2px;">
+          industrial collaboration
+        </span>
+      
+    </div>
+  
+</div>
+
+
+</div>
+
+
+<h2 id="project-overview">Project Overview</h2>
+
+<p><strong>Happy Baby - Humanoid</strong> is an industrial research collaboration between AiRA Lab and <strong>Magicwave</strong> (since April 2026). Working with the <strong>Unitree R1</strong> humanoid, the team builds a robot that people can simply talk to: it listens, answers by voice, and then acts, either with an expressive gesture or by finding and walking to the object it was asked about.</p>
+
+<p>The project brings together three layers of humanoid intelligence:</p>
+
+<ul>
+  <li>
+<strong>Conversational interaction</strong>: speech, language models (OpenAI API) and spoken replies for natural dialogue</li>
+  <li>
+<strong>Vision-language-action policies</strong>: language-conditioned manipulation with <strong>NVIDIA GR00T N1.7</strong>, trained in NVIDIA Isaac Sim and deployed on the physical robot</li>
+  <li>
+<strong>Whole-body control</strong>: locomotion balance and upper-body teleoperation tracking with policies trained in <strong>Isaac Lab</strong>, validated in simulation, then deployed on hardware</li>
+</ul>
+
+<h2 id="interactive-behaviours">Interactive Behaviours</h2>
+
+<p>A person speaks to the robot, and it responds with one of the following behaviours:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Behaviour</th>
+      <th>What the robot does</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>👋 Wave</td>
+      <td>Greets people or says goodbye with a wave and a spoken reply</td>
+    </tr>
+    <tr>
+      <td>🤝 Handshake</td>
+      <td>Extends its hand when asked to shake and answers “Nice to meet you”</td>
+    </tr>
+    <tr>
+      <td>🎁 Give a gift</td>
+      <td>Offers an item to the person on a spoken request</td>
+    </tr>
+    <tr>
+      <td>❤️ Heart</td>
+      <td>Makes a heart gesture when complimented or asked</td>
+    </tr>
+    <tr>
+      <td>😎 Cool pose</td>
+      <td>Strikes a casual pose on request</td>
+    </tr>
+    <tr>
+      <td>✊ Determined fist</td>
+      <td>Raises a fist to show determination</td>
+    </tr>
+    <tr>
+      <td>👁️ Describe the scene</td>
+      <td>Says what it sees in the environment</td>
+    </tr>
+    <tr>
+      <td>👉 Find and point</td>
+      <td>Locates a requested object (e.g. a water jug or fire extinguisher) and points at it</td>
+    </tr>
+    <tr>
+      <td>🧭 Find and walk</td>
+      <td>Locates the requested object with a 2D camera and walks to it, even after the object has been moved</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The robot runs one task at a time: a new movement command pauses search and walking, and the reverse. Gestures run only while the robot is armed and in walking mode; otherwise it answers by voice alone.</p>
+
+<h2 id="demonstrations">Demonstrations</h2>
+
+<h3 id="voice-interaction-object-search-and-navigation">Voice interaction, object search and navigation</h3>
+
+<div class="video-grid" data-cols="4">
+<figure class="video">
+  <video src="/AiRA/images/projects/happy-baby/unitree-r1-m08.mp4" poster="/AiRA/images/projects/happy-baby/unitree-r1-m08.jpg" controls="" preload="none" playsinline=""></video>
+  
+    <figcaption class="video-caption">
+      Scene description: the robot is asked what it sees.
+
+    </figcaption>
+  
+</figure>
+
+<figure class="video">
+  <video src="/AiRA/images/projects/happy-baby/unitree-r1-m09.mp4" poster="/AiRA/images/projects/happy-baby/unitree-r1-m09.jpg" controls="" preload="none" playsinline=""></video>
+  
+    <figcaption class="video-caption">
+      Voice interaction with spoken and gesture responses.
+
+    </figcaption>
+  
+</figure>
+
+<figure class="video">
+  <video src="/AiRA/images/projects/happy-baby/unitree-r1-m10.mp4" poster="/AiRA/images/projects/happy-baby/unitree-r1-m10.jpg" controls="" preload="none" playsinline=""></video>
+  
+    <figcaption class="video-caption">
+      Find and point: the robot locates an object and points at it.
+
+    </figcaption>
+  
+</figure>
+
+<figure class="video">
+  <video src="/AiRA/images/projects/happy-baby/unitree-r1-m11.mp4" poster="/AiRA/images/projects/happy-baby/unitree-r1-m11.jpg" controls="" preload="none" playsinline=""></video>
+  
+    <figcaption class="video-caption">
+      Find and walk: the robot walks to the requested object, even after it is moved.
+
+    </figcaption>
+  
+</figure>
+
+</div>
+
+<h3 id="gr00t-n17-language-conditioned-number-pointing">GR00T N1.7: language-conditioned number pointing</h3>
+
+<p>A vision-language-action policy (GR00T N1.7) receives the head-camera view and a language instruction, then moves a hand onto the requested number, first in simulation and then on the physical robot.</p>
+
+<div class="video-grid" data-cols="2">
+<figure class="video">
+  <video src="/AiRA/images/projects/happy-baby/groot-sim-point-4.mp4" poster="/AiRA/images/projects/happy-baby/groot-sim-point-4.jpg" controls="" preload="none" playsinline=""></video>
+  
+    <figcaption class="video-caption">
+      NVIDIA Isaac Sim: pointing to number 4 (head-camera view).
+
+    </figcaption>
+  
+</figure>
+
+<figure class="video">
+  <video src="/AiRA/images/projects/happy-baby/groot-real-point.mp4" poster="/AiRA/images/projects/happy-baby/groot-real-point.jpg" controls="" preload="none" playsinline=""></video>
+  
+    <figcaption class="video-caption">
+      Physical Unitree R1: left hand pointing to number 3 (head-camera view).
+
+    </figcaption>
+  
+</figure>
+
+</div>
+
+<h3 id="whole-body-control">Whole-body control</h3>
+
+<p>Locomotion and upper-body tracking policies trained in Isaac Lab and deployed on the physical humanoid.</p>
+
+<div class="video-grid" data-cols="2">
+<figure class="video">
+  <video src="/AiRA/images/projects/happy-baby/magicwave_1.mp4" poster="/AiRA/images/projects/happy-baby/magicwave_1.jpg" controls="" preload="none" playsinline=""></video>
+  
+    <figcaption class="video-caption">
+      Whole-body control on the physical Unitree humanoid (demo 1).
+
+    </figcaption>
+  
+</figure>
+
+<figure class="video">
+  <video src="/AiRA/images/projects/happy-baby/magicwave_2.mp4" poster="/AiRA/images/projects/happy-baby/magicwave_2.jpg" controls="" preload="none" playsinline=""></video>
+  
+    <figcaption class="video-caption">
+      Whole-body control on the physical Unitree humanoid (demo 2).
+
+    </figcaption>
+  
+</figure>
+
+</div>
+
+<h2 id="technical-stack">Technical Stack</h2>
+
+<ul>
+  <li>
+<strong>Robot</strong>: Unitree R1 humanoid with head camera</li>
+  <li>
+<strong>Learning &amp; simulation</strong>: NVIDIA GR00T N1.7, NVIDIA Isaac Sim, Isaac Lab</li>
+  <li>
+<strong>Interaction</strong>: OpenAI API for dialogue, 2D-camera-based distance estimation for object search and navigation</li>
+  <li>
+<strong>Software</strong>: Python, ROS 2, real-time control on the Unitree platform</li>
+</ul>
+
+<h2 id="team-members">Team Members</h2>
+
+<ul>
+  <li>
+<strong>Nguyễn Việt Anh</strong>: voice interaction, gesture behaviours, object search and navigation, GR00T N1.7 VLA policy</li>
+  <li>
+<strong>Nguyễn Trọng Giáp</strong>: whole-body control, locomotion balance and upper-body teleoperation tracking</li>
+</ul>
+
+<h2 id="partner">Partner</h2>
+
+<ul>
+  <li>
+<strong>Magicwave</strong> (industrial partner)</li>
+</ul>
+
+
+
+  
+
+  <p class="center">
+    <a href="/AiRA/research/?search=%22Happy%20Baby%20-%20Humanoid%22">
+      🔍 Search for Happy Baby - Humanoid related papers on the Research page
+    </a>
+  </p>
+  </section>
+
+
+    </main>
+    
+
+
+<footer class="background" style="--image: url('/AiRA/images/background.jpg')" data-dark="true" data-size="wide">
+  <!--
+    <div>
+      Extra details like contact info or address
+    </div>
+  -->
+
+  <div>
+    
+      
+      
+      
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="mailto:contact@AiRA-HUST.com" data-tooltip="Email" data-style="bare" aria-label="Email">
+      <i class="icon fa-solid fa-envelope"></i>
+      
+    </a>
+  </div>
+
+
+    
+      
+      
+      
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://orcid.org/0000-0001-6219-1322" data-tooltip="ORCID" data-style="bare" aria-label="ORCID">
+      <i class="icon fa-brands fa-orcid"></i>
+      
+    </a>
+  </div>
+
+
+    
+      
+      
+      
+
+
+
+  <div class="button-wrapper">
+    <a class="button" href="https://scholar.google.com/citations?user=P9yPJnsAAAAJ" data-tooltip="Google Scholar" data-style="bare" aria-label="Google Scholar">
+      <i class="icon fa-brands fa-google"></i>
+      
+    </a>
+  </div>
+
+
+    
+  </div>
+
+  <div>
+    © 2026
+    AiRA-HUST
+      |   Built with
+    <a href="https://github.com/greenelab/lab-website-template">
+      Lab Website Template
+    </a>
+  </div>
+
+  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
+</footer>
+
+  </body>
+</html>
