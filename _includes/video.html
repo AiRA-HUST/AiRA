@@ -1,0 +1,13 @@
+<figure class="video">
+  <video
+    src="{{ include.src | relative_url | uri_escape }}"
+    {% if include.poster %}poster="{{ include.poster | relative_url | uri_escape }}"{% endif %}
+    {% if include.autoplay %}autoplay loop muted{% else %}controls preload="none"{% endif %}
+    playsinline
+  ></video>
+  {% if include.caption %}
+    <figcaption class="video-caption">
+      {{ include.caption | markdownify | remove: "<p>" | remove: "</p>" }}
+    </figcaption>
+  {% endif %}
+</figure>

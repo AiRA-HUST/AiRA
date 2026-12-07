@@ -21,11 +21,11 @@ Our projects bridge the gap between fundamental AI research and real-world appli
 
 {% include section.html %}
 
-## On Going
+## Scientific Research
 
-{% assign ongoing_projects = site.data.projects | where_exp: "project", "project.group != 'featured'" %}
-{% capture ongoing_content %}
-{% for project in ongoing_projects %}
+{% assign scientific_projects = site.data.projects | where_exp: "project", "project.group == 'scientific'" %}
+{% capture scientific_projects_content %}
+{% for project in scientific_projects %}
   {% include card.html 
     title=project.title 
     subtitle=project.subtitle 
@@ -38,6 +38,27 @@ Our projects bridge the gap between fundamental AI research and real-world appli
 {% endfor %}
 {% endcapture %}
 
-{% include grid.html content=ongoing_content %}
+{% include grid.html content=scientific_projects_content %}
+
+{% include section.html %}
+
+## Industrial Research
+
+{% assign industrial_projects = site.data.projects | where_exp: "project", "project.group == 'industrial'" %}
+{% capture industrial_projects_content %}
+{% for project in industrial_projects %}
+  {% include card.html 
+    title=project.title 
+    subtitle=project.subtitle 
+    image=project.image 
+    link=project.link 
+    description=project.description 
+    tags=project.tags 
+    style="large"
+  %}
+{% endfor %}
+{% endcapture %}
+
+{% include grid.html content=industrial_projects_content %}
 
 {% include section.html %}

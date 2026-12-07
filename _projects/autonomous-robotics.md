@@ -48,6 +48,23 @@ These tracks jointly support our long-term goal of **Trustworthy Embodied Genera
 - **World Models & Long-Horizon Planning**: Modeling dynamics and semantics to support predictive, explainable behaviour  
 - **Human-Robot Interaction**: Intuitive interfaces for collaboration with non-expert users
 
+## Research Highlights
+
+### Dynamic Tool Manipulation
+
+*Simulation + learning*
+
+A learned model predicts a flexible rod's endpoint response from sparse visual markers, and sampling-based MPC uses it to bring the tool tip beyond its quasi-static reach. Instead of treating the tool's flexibility as a disturbance, the controller exploits the rod's passive dynamics, so a robot-held flexible tool can reach targets that a slow, quasi-static motion cannot.
+
+{% comment %}
+  Video slot: put the video file in images/projects/dynamic-tool/ and remove this comment wrapper.
+  <div class="video-grid" data-cols="2">
+  {% include video.html src="images/projects/dynamic-tool/dynamic-tool.mp4" poster="images/projects/dynamic-tool/dynamic-tool.jpg" caption="Sampling-based MPC with a learned endpoint model drives the flexible tool tip beyond its quasi-static reach." %}
+  </div>
+{% endcomment %}
+
+*Team: Nguyễn Trọng Giáp, Trương Quốc Chiến*
+
 ## Robotic Platforms
 
 Our research is deployed on a diverse set of platforms:

@@ -1,0 +1,59 @@
+---
+---
+
+$two: 750px;
+$one: 500px;
+
+.video-grid {
+  display: grid;
+  --repeat: 3;
+  grid-template-columns: repeat(var(--repeat), 1fr);
+  align-items: start;
+  gap: 24px;
+  margin: 30px 0;
+}
+
+.video-grid[data-cols="2"] {
+  --repeat: 2;
+}
+
+.video-grid[data-cols="4"] {
+  --repeat: 4;
+}
+
+@media (max-width: $two) {
+  .video-grid,
+  .video-grid[data-cols="4"] {
+    --repeat: 2;
+  }
+}
+
+@media (max-width: $one) {
+  .video-grid,
+  .video-grid[data-cols="2"],
+  .video-grid[data-cols="4"] {
+    --repeat: 1;
+  }
+}
+
+.video {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  min-width: 0;
+}
+
+.video video {
+  width: 100%;
+  max-height: 70vh;
+  background: #000;
+  border-radius: var(--rounded);
+  box-shadow: var(--shadow);
+}
+
+.video-caption {
+  font-size: 0.9em;
+  font-style: italic;
+  text-align: center;
+}
