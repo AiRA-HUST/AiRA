@@ -8,6 +8,7 @@ aliases:
   - "Anh Nguyen Viet"
 links:
   email: "anh.nv226174@sis.hust.edu.vn"
+  website: "https://vietanh-mechatronics.github.io/"
 ---
 
 Anh Viet Nguyen is a fifth-year undergraduate student in the Department of Mechatronics at the School of Mechanical Engineering, Hanoi University of Science and Technology. He is an active member of the AiRA Laboratory, where he focuses on the intersection of artificial intelligence and robotics learning systems.

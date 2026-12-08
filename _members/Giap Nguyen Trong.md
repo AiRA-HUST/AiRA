@@ -9,6 +9,7 @@ aliases:
   - "Giap Nguyen"
 links:
   email: "giap.nt226191@sis.hust.edu.vn"
+  website: "https://giapinner88.github.io/"
 ---
 
 Nguyen Trong Giap is a fifth-year undergraduate student in the Department of Mechatronics at the School of Mechanical Engineering, Hanoi University of Science and Technology. He is actively involved in research activities at the AiRA Laboratory, specializing in soft and flexible robotics systems with a focus on AI-enhanced modeling and control.
