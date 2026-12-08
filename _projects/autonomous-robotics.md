@@ -63,8 +63,6 @@ A learned model predicts a flexible rod's endpoint response from sparse visual m
   </div>
 {% endcomment %}
 
-*Team: Nguyễn Trọng Giáp, Trương Quốc Chiến*
-
 ## Robotic Platforms
 
 Our research is deployed on a diverse set of platforms:
